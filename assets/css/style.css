@@ -1791,3 +1791,18 @@ html:has(#skeleton) .mobile-nav-toggle {
   border-radius: 8px;
   transform: scale(0.8);
 }
+
+/* Show More ng Portfolio */
+#portfolio-more {
+  margin-top: 10px;
+  padding: 12px 34px;
+  border: 0;
+  border-radius: 30px;
+  background: var(--gradient);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+#portfolio-more:hover {
+  filter: brightness(1.1);
+}

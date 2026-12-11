@@ -188,6 +188,26 @@
 
       let portfolioFilters = select('#portfolio-flters li', true);
 
+      // Show More: ilang card muna ang makikita bawat pindot
+      const step = 9;
+      let limit = step;
+      let currentFilter = '*';
+      const showMore = select('#portfolio-more');
+
+      const applyPortfolio = () => {
+        const matches = Array.from(portfolioContainer.querySelectorAll('.portfolio-item'))
+          .filter((item) => currentFilter === '*' || item.matches(currentFilter));
+        const visible = new Set(matches.slice(0, limit));
+        portfolioIsotope.arrange({
+          filter: (item) => visible.has(item)
+        });
+        if (showMore) showMore.parentElement.hidden = matches.length <= limit;
+      };
+
+      portfolioIsotope.on('arrangeComplete', function() {
+        AOS.refresh()
+      });
+
       on('click', '#portfolio-flters li', function(e) {
         e.preventDefault();
         portfolioFilters.forEach(function(el) {
@@ -195,13 +215,19 @@
         });
         this.classList.add('filter-active');
 
-        portfolioIsotope.arrange({
-          filter: this.getAttribute('data-filter')
-        });
-        portfolioIsotope.on('arrangeComplete', function() {
-          AOS.refresh()
-        });
+        currentFilter = this.getAttribute('data-filter');
+        limit = step;
+        applyPortfolio();
       }, true);
+
+      if (showMore) {
+        showMore.addEventListener('click', () => {
+          limit += step;
+          applyPortfolio();
+        });
+      }
+
+      applyPortfolio();
     }
 
   });
