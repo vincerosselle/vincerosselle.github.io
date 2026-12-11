@@ -1745,3 +1745,31 @@ body *::after {
 html:has(#skeleton) {
   overflow: hidden;
 }
+
+
+/* Malaking user icon sa puwesto ng picture sa hero */
+#skeleton .sk-user {
+  position: absolute;
+  top: 7vh;
+  right: 6vh;
+  width: min(105vh, 52vw);
+  height: 93vh;
+  border-radius: 0;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 988 830' preserveAspectRatio='none'%3E%3Cellipse cx='470' cy='240' rx='385' ry='240'/%3E%3Cpath d='M0 640C0 520 90 440 220 440H770C900 440 988 520 988 640C988 720 960 780 950 830H50C40 760 0 720 0 640Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 988 830' preserveAspectRatio='none'%3E%3Cellipse cx='470' cy='240' rx='385' ry='240'/%3E%3Cpath d='M0 640C0 520 90 440 220 440H770C900 440 988 520 988 640C988 720 960 780 950 830H50C40 760 0 720 0 640Z'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.sk-hero {
+  position: relative;
+}
+@media (max-width: 991px) {
+  #skeleton .sk-user {
+    right: 5vw;
+    width: 90vw;
+    opacity: 0.5;
+  }
+}
+@media (min-width: 992px) and (max-width: 1500px) {
+  #skeleton .sk-user {
+    opacity: 0.5;
+  }
+}
