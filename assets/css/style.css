@@ -1921,3 +1921,16 @@ body.lb-details .glightbox-container iframe {
 [data-theme="dark"] .portfolio-details .portfolio-details-slider img {
   border-color: #334155;
 }
+/* Download CV button */
+.btn-cv {
+  display: inline-block;
+  padding: 12px 34px;
+  border-radius: 30px;
+  background: var(--gradient);
+  color: #fff;
+  font-weight: 600;
+}
+.btn-cv:hover {
+  color: #fff;
+  filter: brightness(1.1);
+}
