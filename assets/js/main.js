@@ -152,6 +152,15 @@
   }
 
   /**
+   * Alisin ang placeholder kapag loaded na ang picture
+   */
+  select('.portfolio-wrap img', true).forEach((img) => {
+    const done = () => img.classList.add('loaded');
+    if (img.complete && img.naturalWidth) done();
+    else img.addEventListener('load', done);
+  });
+
+  /**
    * Porfolio isotope and filter
    */
   window.addEventListener('load', () => {
