@@ -302,6 +302,12 @@
   /**
    * Dark/Light mode toggle
    */
+  // Sumunod sa light/dark mode ang mga page na walang toggle (hal. details popup)
+  if (!select('#theme-toggle')) {
+    const saved = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+  }
   const themeToggle = select('#theme-toggle');
   if (themeToggle) {
     // Apply saved theme immediately (also handled by inline script for flash prevention)

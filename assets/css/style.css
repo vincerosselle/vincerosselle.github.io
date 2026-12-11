@@ -1882,3 +1882,42 @@ body.lb-details .glightbox-container iframe {
 .portfolio-details .portfolio-details-slider .swiper-wrapper {
   padding-bottom: 8px;
 }
+/* Nakagitna pataas-pababa ang kanang content sa popup */
+@media (min-width: 992px) {
+  .portfolio-details > .container > .row {
+    align-items: center;
+  }
+}
+
+/* Dark mode ng details popup */
+[data-theme="dark"] body.lb-details .glightbox-container .gslide-media,
+[data-theme="dark"] body.lb-details .glightbox-container iframe {
+  background: #0f172a;
+}
+[data-theme="dark"] #main > .portfolio-details,
+[data-theme="dark"] #preloader {
+  background: #0f172a;
+}
+[data-theme="dark"] .portfolio-details .portfolio-info {
+  background: #1e293b;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.35);
+}
+[data-theme="dark"] .portfolio-details .portfolio-info h3 {
+  color: #f1f5f9;
+  border-color: #334155;
+}
+[data-theme="dark"] .portfolio-details .portfolio-info li {
+  color: #cbd5e1;
+}
+[data-theme="dark"] .portfolio-details .portfolio-info a {
+  color: #60a5fa;
+}
+[data-theme="dark"] .portfolio-details .portfolio-description h2 {
+  color: #f1f5f9;
+}
+[data-theme="dark"] .portfolio-details .portfolio-description p {
+  color: #cbd5e1;
+}
+[data-theme="dark"] .portfolio-details .portfolio-details-slider img {
+  border-color: #334155;
+}
