@@ -1768,3 +1768,26 @@ html:has(#skeleton) {
 .sk-hero {
   position: relative;
 }
+
+
+/* Skeleton din ang dark/light toggle at menu button habang naglo-load */
+html:has(#skeleton) .toggle-track,
+html:has(#skeleton) .mobile-nav-toggle {
+  background: linear-gradient(100deg, #e2e8f0 40%, #f8fafc 50%, #e2e8f0 60%) 0 0 / 200% 100%;
+  box-shadow: none;
+  animation: placeholder-shimmer 1.2s linear infinite;
+  pointer-events: none;
+}
+html[data-theme="dark"]:has(#skeleton) .toggle-track,
+html[data-theme="dark"]:has(#skeleton) .mobile-nav-toggle {
+  background-image: linear-gradient(100deg, #1e293b 40%, #334155 50%, #1e293b 60%);
+}
+html:has(#skeleton) .toggle-thumb,
+html:has(#skeleton) .toggle-track::before {
+  visibility: hidden;
+}
+html:has(#skeleton) .mobile-nav-toggle {
+  color: transparent;
+  border-radius: 8px;
+  transform: scale(0.8);
+}
