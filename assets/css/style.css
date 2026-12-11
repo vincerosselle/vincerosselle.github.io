@@ -1685,3 +1685,58 @@ body *::after {
   background: #475569;
 }
 
+
+/*--------------------------------------------------------------
+# Skeleton loading
+--------------------------------------------------------------*/
+#skeleton {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  background: #fff;
+}
+#skeleton span {
+  display: block;
+  border-radius: 12px;
+  background: linear-gradient(100deg, #e2e8f0 40%, #f8fafc 50%, #e2e8f0 60%) 0 0 / 200% 100%;
+  animation: placeholder-shimmer 1.2s linear infinite;
+}
+.sk-nav {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: none;
+}
+.sk-nav span {
+  width: 56px;
+  height: 56px;
+  margin: 8px 0;
+}
+.sk-hero {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 0 20px;
+}
+.sk-title {
+  width: min(600px, 85%);
+  height: 48px;
+}
+.sk-subtitle {
+  width: min(380px, 60%);
+  height: 26px;
+}
+@media (min-width: 992px) {
+  .sk-nav { display: block; }
+  .sk-hero { align-items: flex-start; padding-left: 172px; }
+}
+[data-theme="dark"] #skeleton {
+  background: #0f172a;
+}
+[data-theme="dark"] #skeleton span {
+  background-image: linear-gradient(100deg, #1e293b 40%, #334155 50%, #1e293b 60%);
+}
