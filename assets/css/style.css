@@ -1827,3 +1827,28 @@ html:has(#skeleton) .mobile-nav-toggle {
     height: 70vh;
   }
 }
+
+/* Skeleton na hugis details page */
+body.lb-details .glightbox-container .gloader {
+  border-radius: 0;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 500' preserveAspectRatio='none'%3E%3Crect width='640' height='500' rx='10'/%3E%3Crect x='680' width='320' height='190' rx='14'/%3E%3Crect x='680' y='225' width='140' height='34' rx='8'/%3E%3Crect x='680' y='285' width='320' height='18' rx='6'/%3E%3Crect x='680' y='320' width='300' height='18' rx='6'/%3E%3Crect x='680' y='355' width='320' height='18' rx='6'/%3E%3Crect x='680' y='390' width='220' height='18' rx='6'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 500' preserveAspectRatio='none'%3E%3Crect width='640' height='500' rx='10'/%3E%3Crect x='680' width='320' height='190' rx='14'/%3E%3Crect x='680' y='225' width='140' height='34' rx='8'/%3E%3Crect x='680' y='285' width='320' height='18' rx='6'/%3E%3Crect x='680' y='320' width='300' height='18' rx='6'/%3E%3Crect x='680' y='355' width='320' height='18' rx='6'/%3E%3Crect x='680' y='390' width='220' height='18' rx='6'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+@media (max-width: 991px) {
+  body.lb-details .glightbox-container .gloader {
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 700' preserveAspectRatio='none'%3E%3Crect width='400' height='250' rx='10'/%3E%3Crect y='275' width='400' height='170' rx='14'/%3E%3Crect y='475' width='140' height='30' rx='8'/%3E%3Crect y='530' width='400' height='18' rx='6'/%3E%3Crect y='565' width='370' height='18' rx='6'/%3E%3Crect y='600' width='400' height='18' rx='6'/%3E%3Crect y='635' width='250' height='18' rx='6'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 700' preserveAspectRatio='none'%3E%3Crect width='400' height='250' rx='10'/%3E%3Crect y='275' width='400' height='170' rx='14'/%3E%3Crect y='475' width='140' height='30' rx='8'/%3E%3Crect y='530' width='400' height='18' rx='6'/%3E%3Crect y='565' width='370' height='18' rx='6'/%3E%3Crect y='600' width='400' height='18' rx='6'/%3E%3Crect y='635' width='250' height='18' rx='6'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  }
+}
+
+/* Skeleton ng mga icon sa Skills */
+.skills-content img.img-fluid:not(.loaded),
+[data-theme="dark"] .skills-content img.img-fluid:not(.loaded) {
+  color: transparent;
+  border-radius: 12px;
+  background: linear-gradient(100deg, #e2e8f0 40%, #f8fafc 50%, #e2e8f0 60%) 0 0 / 200% 100%;
+  animation: placeholder-shimmer 1.2s linear infinite;
+}
+[data-theme="dark"] .skills-content img.img-fluid:not(.loaded) {
+  background-image: linear-gradient(100deg, #1e293b 40%, #334155 50%, #1e293b 60%);
+}

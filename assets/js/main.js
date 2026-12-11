@@ -162,7 +162,7 @@
   /**
    * Alisin ang placeholder kapag loaded na ang picture
    */
-  select('.portfolio-wrap img', true).forEach((img) => {
+  select('.portfolio-wrap img, .skills-content img', true).forEach((img) => {
     const done = () => img.classList.add('loaded');
     if (img.complete && img.naturalWidth) done();
     else img.addEventListener('load', done);
@@ -247,6 +247,10 @@
     width: '90%',
     height: '90vh'
   });
+
+  // para malaman ng CSS kung details page ang binubuksan (iba ang hugis ng skeleton)
+  portfolioDetailsLightbox.on('open', () => document.body.classList.add('lb-details'));
+  portfolioDetailsLightbox.on('close', () => document.body.classList.remove('lb-details'));
 
   /**
    * Portfolio details slider
