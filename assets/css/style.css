@@ -1806,3 +1806,24 @@ html:has(#skeleton) .mobile-nav-toggle {
 #portfolio-more:hover {
   filter: brightness(1.1);
 }
+
+/* Skeleton sa halip na spinner habang naglo-load ang lightbox */
+.glightbox-container .gloader {
+  top: 50%;
+  left: 50%;
+  right: auto;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  width: min(86vw, 140vh);
+  height: min(80vh, 52vw);
+  border: 0;
+  border-radius: 12px;
+  background: linear-gradient(100deg, #1e293b 40%, #334155 50%, #1e293b 60%) 0 0 / 200% 100%;
+  animation: placeholder-shimmer 1.2s linear infinite;
+}
+@media (max-width: 767px) {
+  .glightbox-container .gloader {
+    width: 92vw;
+    height: 70vh;
+  }
+}
