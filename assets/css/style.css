@@ -1763,9 +1763,7 @@ html:has(#skeleton) {
 }
 @media (max-width: 991px) {
   #skeleton .sk-user {
-    right: 5vw;
-    width: 90vw;
-    opacity: 0.5;
+    display: none;
   }
 }
 @media (min-width: 992px) and (max-width: 1500px) {
