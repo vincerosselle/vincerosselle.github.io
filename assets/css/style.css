@@ -1934,3 +1934,16 @@ body.lb-details .glightbox-container iframe {
   color: #fff;
   filter: brightness(1.1);
 }
+
+/* Mas maliwanag na link sa dark mode */
+[data-theme="dark"] .about .content a:not(.btn-cv),
+[data-theme="dark"] .contact .info a {
+  color: #60a5fa;
+}
+[data-theme="dark"] .about .content a:not(.btn-cv):hover,
+[data-theme="dark"] .contact .info a:hover {
+  color: #93c5fd;
+}
+[data-theme="dark"] .resume .resume-item h4 {
+  color: #60a5fa;
+}
