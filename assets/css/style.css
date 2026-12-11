@@ -1756,8 +1756,10 @@ html:has(#skeleton) {
     display: block;
     position: absolute;
     top: 50%;
-    right: 8vw;
-    width: min(55vh, 30vw);
+    /* 772px = dulo ng placeholder ng pangalan; nakagitna ang bilog sa natitirang space */
+    --size: min(70vh, calc((100vw - 772px) * 0.65));
+    right: calc((100vw - 772px - var(--size)) / 2);
+    width: var(--size);
     aspect-ratio: 1;
     border-radius: 50%;
     transform: translateY(-50%);
