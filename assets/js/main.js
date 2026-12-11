@@ -283,17 +283,8 @@
     }
 
     themeToggle.addEventListener('click', () => {
-      const thumb = themeToggle.querySelector('.toggle-thumb');
       const currentTheme = document.documentElement.getAttribute('data-theme');
       const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-
-      // Set CSS variable for bounce animation direction
-      thumb.style.setProperty('--thumb-x', newTheme === 'dark' ? '26px' : '0px');
-
-      // Trigger bounce animation
-      thumb.classList.remove('animate');
-      void thumb.offsetWidth; // force reflow
-      thumb.classList.add('animate');
 
       // Apply theme
       document.documentElement.setAttribute('data-theme', newTheme);

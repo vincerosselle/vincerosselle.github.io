@@ -1364,17 +1364,6 @@ html {
   box-shadow: 0 0 14px rgba(226, 232, 240, 0.6);
 }
 
-/* Toggle click animation */
-.toggle-thumb.animate {
-  animation: thumb-bounce 0.4s ease;
-}
-@keyframes thumb-bounce {
-  0%   { transform: translateX(var(--thumb-x, 0)) scale(1); }
-  40%  { transform: translateX(var(--thumb-x, 0)) scale(1.2, 0.8); }
-  70%  { transform: translateX(var(--thumb-x, 0)) scale(0.9, 1.1); }
-  100% { transform: translateX(var(--thumb-x, 0)) scale(1); }
-}
-
 /*--------------------------------------------------------------
 # Dark Mode Overrides
 --------------------------------------------------------------*/
