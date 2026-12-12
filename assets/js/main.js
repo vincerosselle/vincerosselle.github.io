@@ -136,6 +136,15 @@
   }
 
   /**
+   * Reveal the page once the window, icon font and web fonts have loaded
+   */
+  const revealPage = () => document.documentElement.classList.remove('js-loading');
+  window.addEventListener('load', () => {
+    (document.fonts ? document.fonts.ready : Promise.resolve()).then(revealPage);
+  });
+  setTimeout(revealPage, 4000); // fallback so the page never stays hidden
+
+  /**
    * Hero type effect
    */
   const typed = select('.typed')

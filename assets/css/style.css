@@ -1701,6 +1701,11 @@ body *::after {
 body {
   animation: page-fade-in 0.5s ease both;
 }
+/* Hidden until icons and fonts are loaded; the fade-in starts when this class is removed */
+html.js-loading body {
+  animation: none;
+  opacity: 0;
+}
 @keyframes page-fade-in {
   from { opacity: 0; }
   to { opacity: 1; }
