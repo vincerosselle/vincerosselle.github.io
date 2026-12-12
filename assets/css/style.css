@@ -162,8 +162,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @media (min-width: 992px) {
-  #main {
-    margin-left: 100px;
+  /* Sections span the full width (their background also fills the area behind the sidebar);
+     the left padding keeps the content clear of the sidebar */
+  #main > section {
+    padding-left: 100px;
   }
 }
 /*--------------------------------------------------------------
