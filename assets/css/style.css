@@ -329,6 +329,9 @@ h1, h2, h3, h4, h5, h6 {
 @media (max-width: 992px) {
   #hero {
     text-align: center;
+    /* Fit the photo to the screen height and center the person horizontally */
+    background-size: auto 100%;
+    background-position: 80% top;
   }
   #hero h1 {
     font-size: 36px;
