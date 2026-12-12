@@ -152,7 +152,7 @@
   }
 
   /**
-   * Alisin ang placeholder kapag loaded na ang picture
+   * Remove the placeholder once the image has loaded
    */
   select('.portfolio-wrap img, .skills-content img', true).forEach((img) => {
     const done = () => img.classList.add('loaded');
@@ -180,7 +180,7 @@
 
       let portfolioFilters = select('#portfolio-flters li', true);
 
-      // Show More: ilang card muna ang makikita bawat pindot
+      // Show More: how many cards are revealed per click
       const step = 9;
       let limit = step;
       let currentFilter = '*';
@@ -240,7 +240,7 @@
     height: '90vh'
   });
 
-  // para malaman ng CSS kung details page ang binubuksan (iba ang hugis ng skeleton)
+  // lets CSS know a details page is open (its skeleton has a different shape)
   portfolioDetailsLightbox.on('open', () => document.body.classList.add('lb-details'));
   portfolioDetailsLightbox.on('close', () => document.body.classList.remove('lb-details'));
 
@@ -290,7 +290,7 @@
   /**
    * Dark/Light mode toggle
    */
-  // Sumunod sa light/dark mode ang mga page na walang toggle (hal. details popup)
+  // Follow light/dark mode on pages without a toggle (e.g. the details popup)
   if (!select('#theme-toggle')) {
     const saved = localStorage.getItem('theme');
     const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;

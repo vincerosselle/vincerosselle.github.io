@@ -618,7 +618,7 @@ section {
   height: auto;
   display: block;
 }
-/* Placeholder habang naglo-load ang picture */
+/* Placeholder while the image is loading */
 .portfolio .portfolio-wrap img:not(.loaded) {
   color: transparent;
   background: linear-gradient(100deg, #e2e8f0 40%, #f8fafc 50%, #e2e8f0 60%) 0 0 / 200% 100%;
@@ -630,7 +630,7 @@ section {
 @keyframes placeholder-shimmer {
   to { background-position: -200% 0; }
 }
-/* Fade-in kapag loaded na ang picture */
+/* Fade in once the image has loaded */
 .portfolio .portfolio-wrap img.loaded,
 .skills-content img.loaded {
   animation: img-fade-in 0.4s ease both;
@@ -1706,7 +1706,7 @@ body {
   to { opacity: 1; }
 }
 
-/* Show More ng Portfolio */
+/* Portfolio "Show More" button */
 #portfolio-more {
   margin-top: 10px;
   padding: 12px 34px;
@@ -1721,7 +1721,7 @@ body {
   filter: brightness(1.1);
 }
 
-/* Skeleton sa halip na spinner habang naglo-load ang lightbox */
+/* Skeleton instead of a spinner while the lightbox loads */
 .glightbox-container .gloader {
   top: 50%;
   left: 50%;
@@ -1742,7 +1742,7 @@ body {
   }
 }
 
-/* Skeleton na hugis details page */
+/* Skeleton shaped like the details page */
 body.lb-details .glightbox-container .gloader {
   border-radius: 0;
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 500' preserveAspectRatio='none'%3E%3Crect width='640' height='500' rx='10'/%3E%3Crect x='680' width='320' height='190' rx='14'/%3E%3Crect x='680' y='225' width='140' height='34' rx='8'/%3E%3Crect x='680' y='285' width='320' height='18' rx='6'/%3E%3Crect x='680' y='320' width='300' height='18' rx='6'/%3E%3Crect x='680' y='355' width='320' height='18' rx='6'/%3E%3Crect x='680' y='390' width='220' height='18' rx='6'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
@@ -1755,7 +1755,7 @@ body.lb-details .glightbox-container .gloader {
   }
 }
 
-/* Skeleton ng mga icon sa Skills */
+/* Skeleton for the Skills icons */
 .skills-content img.img-fluid:not(.loaded),
 [data-theme="dark"] .skills-content img.img-fluid:not(.loaded) {
   color: transparent;
@@ -1767,7 +1767,7 @@ body.lb-details .glightbox-container .gloader {
   background-image: linear-gradient(100deg, #1e293b 40%, #334155 50%, #1e293b 60%);
 }
 
-/* Disenyo ng details popup */
+/* Details popup design */
 body.lb-details .glightbox-container .gslide-media {
   border-radius: 20px;
   overflow: hidden;
@@ -1778,7 +1778,7 @@ body.lb-details .glightbox-container iframe {
   border-radius: 20px;
 }
 
-/* Nasa gitna ang laman ng details page */
+/* Center the details page content */
 #main:has(> .portfolio-details) {
   margin-left: 0;
   min-height: 100vh;
@@ -1796,14 +1796,14 @@ body.lb-details .glightbox-container iframe {
 .portfolio-details .portfolio-details-slider .swiper-wrapper {
   padding-bottom: 8px;
 }
-/* Nakagitna pataas-pababa ang kanang content sa popup */
+/* Vertically center the right-hand content in the popup */
 @media (min-width: 992px) {
   .portfolio-details > .container > .row {
     align-items: center;
   }
 }
 
-/* Dark mode ng details popup */
+/* Details popup in dark mode */
 [data-theme="dark"] body.lb-details .glightbox-container .gslide-media,
 [data-theme="dark"] body.lb-details .glightbox-container iframe {
   background: #0f172a;
@@ -1849,7 +1849,7 @@ body.lb-details .glightbox-container iframe {
   filter: brightness(1.1);
 }
 
-/* Mas maliwanag na link sa dark mode */
+/* Brighter links in dark mode */
 [data-theme="dark"] .about .content a:not(.btn-cv),
 [data-theme="dark"] .contact .info a {
   color: #60a5fa;
