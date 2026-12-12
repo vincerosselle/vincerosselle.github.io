@@ -2,7 +2,7 @@
 
 👋 Freelance Web Developer based in Zambales, Philippines
 
-🛠️ WordPress, Shopify, WooCommerce, custom PHP, ACF, Elementor, Figma
+🛠️ WordPress, Shopify, WooCommerce, custom PHP, ACF
 
 🌐 Portfolio: [vincerosselle.github.io](https://vincerosselle.github.io)
 
