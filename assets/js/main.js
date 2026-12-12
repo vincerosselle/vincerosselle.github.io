@@ -152,14 +152,6 @@
   }
 
   /**
-   * Alisin ang skeleton kapag loaded na ang page
-   */
-  let skeleton = select('#skeleton');
-  if (skeleton) {
-    window.addEventListener('load', () => skeleton.remove());
-  }
-
-  /**
    * Alisin ang placeholder kapag loaded na ang picture
    */
   select('.portfolio-wrap img, .skills-content img', true).forEach((img) => {

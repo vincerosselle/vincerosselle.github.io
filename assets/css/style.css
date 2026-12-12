@@ -1687,109 +1687,14 @@ body *::after {
 
 
 /*--------------------------------------------------------------
-# Skeleton loading
+# Page fade-in
 --------------------------------------------------------------*/
-#skeleton {
-  position: fixed;
-  inset: 0;
-  z-index: 9998;
-  background: #fff;
+body {
+  animation: page-fade-in 0.5s ease both;
 }
-#skeleton span {
-  display: block;
-  border-radius: 12px;
-  background: linear-gradient(100deg, #e2e8f0 40%, #f8fafc 50%, #e2e8f0 60%) 0 0 / 200% 100%;
-  animation: placeholder-shimmer 1.2s linear infinite;
-}
-.sk-nav {
-  position: absolute;
-  left: 15px;
-  top: 50%;
-  transform: translateY(-50%);
-  display: none;
-}
-.sk-nav span {
-  width: 56px;
-  height: 56px;
-  margin: 8px 0;
-}
-.sk-hero {
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 20px;
-  padding: 0 20px;
-}
-.sk-title {
-  width: min(600px, 85%);
-  height: 48px;
-}
-.sk-subtitle {
-  width: min(380px, 60%);
-  height: 26px;
-}
-@media (min-width: 992px) {
-  .sk-nav { display: block; }
-  .sk-hero { align-items: flex-start; padding-left: 172px; }
-}
-[data-theme="dark"] #skeleton {
-  background: #0f172a;
-}
-[data-theme="dark"] #skeleton span {
-  background-image: linear-gradient(100deg, #1e293b 40%, #334155 50%, #1e293b 60%);
-}
-
-/* Walang scroll bar habang nagloload */
-html:has(#skeleton) {
-  overflow: hidden;
-}
-
-
-/* Bilog na placeholder sa puwesto ng picture sa hero (desktop lang) */
-#skeleton .sk-user {
-  display: none;
-}
-@media (min-width: 992px) {
-  #skeleton .sk-user {
-    display: block;
-    position: absolute;
-    top: 50%;
-    /* 772px = dulo ng placeholder ng pangalan; nakagitna ang bilog sa natitirang space */
-    --size: min(70vh, calc((100vw - 772px) * 0.65));
-    right: calc((100vw - 772px - var(--size)) / 2);
-    width: var(--size);
-    aspect-ratio: 1;
-    border-radius: 50%;
-    transform: translateY(-50%);
-  }
-}
-.sk-hero {
-  position: relative;
-}
-
-
-/* Skeleton din ang dark/light toggle at menu button habang naglo-load */
-html:has(#skeleton) .toggle-track,
-html:has(#skeleton) .mobile-nav-toggle {
-  background: linear-gradient(100deg, #e2e8f0 40%, #f8fafc 50%, #e2e8f0 60%) 0 0 / 200% 100%;
-  box-shadow: none;
-  animation: placeholder-shimmer 1.2s linear infinite;
-  pointer-events: none;
-}
-html[data-theme="dark"]:has(#skeleton) .toggle-track,
-html[data-theme="dark"]:has(#skeleton) .mobile-nav-toggle {
-  background-image: linear-gradient(100deg, #1e293b 40%, #334155 50%, #1e293b 60%);
-}
-html:has(#skeleton) .toggle-thumb,
-html:has(#skeleton) .toggle-track::before {
-  visibility: hidden;
-}
-html:has(#skeleton) .mobile-nav-toggle {
-  color: transparent;
-  border-radius: 8px;
-  transform: scale(0.8);
+@keyframes page-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 /* Show More ng Portfolio */
