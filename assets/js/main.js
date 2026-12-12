@@ -85,6 +85,12 @@
     }
     window.addEventListener('load', toggleBacktotop)
     onscroll(document, toggleBacktotop)
+
+    // Scroll to the top without adding "#" to the URL
+    backtotop.addEventListener('click', (e) => {
+      e.preventDefault()
+      window.scrollTo({ top: 0, behavior: 'smooth' })
+    })
   }
 
   /**
