@@ -430,6 +430,12 @@ section {
   color: var(--primary);
   line-height: 0;
 }
+/* Small dot bullets instead of arrows */
+.about .content ul i.bi-circle-fill {
+  font-size: 7px;
+  margin-right: 12px;
+  margin-left: 4px;
+}
 .about .content p:last-child {
   margin-bottom: 0;
 }
