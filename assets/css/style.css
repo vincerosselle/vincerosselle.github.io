@@ -331,7 +331,10 @@ h1, h2, h3, h4, h5, h6 {
     text-align: center;
     /* Fit the photo to the screen height and center the person horizontally */
     background-size: auto 100%;
-    background-position: 80% top;
+    /* The person sits at ~71% of the image width and the image is 1.83x as wide as it is tall.
+       50% centers the image, so shifting it by 0.21 x image width (= 38.7vh) puts the person
+       exactly at the horizontal center on any screen size */
+    background-position: calc(50% - 38.7vh) top;
   }
   #hero h1 {
     font-size: 36px;
@@ -433,6 +436,15 @@ section {
 .about .img-fluid {
   border-radius: var(--radius);
   box-shadow: var(--shadow-md);
+}
+@media (max-width: 991px) {
+  /* When the photo stacks above the text, let it fill the full column width */
+  .about .img-fluid {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
 }
 
 /*--------------------------------------------------------------
