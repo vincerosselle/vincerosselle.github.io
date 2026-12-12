@@ -1135,6 +1135,12 @@ section {
   text-align: center;
   padding: 50px 0 30px;
 }
+@media (max-width: 767px) {
+  /* Extra bottom space so the text clears the back-to-top button */
+  #footer {
+    padding-bottom: 90px;
+  }
+}
 #footer h3 {
   font-size: 32px;
   font-weight: 700;
