@@ -1,12 +1,11 @@
-- 👋 Hi, I’m @vincerosselle
-- 👀 I’m interested in learning codes
-- 🌱 I’m currently learning HTML, CSS, JS, and Bootstrap
-- 💞️ I’m looking to collaborate on teamwork
-- 📫 How to reach me via my email vincerosselleatillo@gmail.com
+# Vince Rosselle Atillo
 
-<!---
-vincerosselle/vincerosselle is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+👋 Freelance Web Developer based in Zambales, Philippines
 
-# vincerosselle.github.io
+🛠️ WordPress, Shopify, WooCommerce, custom PHP, ACF, Elementor, Figma
+
+🌐 Portfolio: [vincerosselle.github.io](https://vincerosselle.github.io)
+
+📩 Email: vincerosselleatillo@gmail.com
+
+💼 Open for freelance projects
